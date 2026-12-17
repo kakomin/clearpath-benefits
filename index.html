@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClearPath Benefits — Find help you're already eligible for</title>
+<style>
+:root{--ink:#14213d;--mut:#5a6a85;--acc:#0b7285;--acc2:#f59f00;--bg:#f6f8fb;--card:#fff;--ok:#1e7e4f;--warn:#b7791f;--line:#e3e9f2}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,#0b3b4f,#0b7285);color:#fff;padding:28px 20px 22px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:800;font-size:22px;letter-spacing:.2px}.logo span{color:var(--acc2)}
+.lang button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px}
+.lang button.on{background:#fff;color:#0b3b4f;font-weight:700}
+h1{font-size:clamp(26px,4.4vw,42px);line-height:1.12;margin:18px 0 8px;max-width:760px}
+.sub{color:#d7ecf1;max-width:720px;font-size:16px;line-height:1.55;margin:0}
+.stats{display:flex;gap:26px;margin-top:18px;flex-wrap:wrap}
+.stats b{font-size:22px;display:block}.stats small{color:#bfe0e8}
+main{padding:22px 0 40px}
+.grid{display:grid;grid-template-columns:380px 1fr;gap:18px;align-items:start}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(20,33,61,.05)}
+.card h2{margin:0 0 4px;font-size:18px}.hint{color:var(--mut);font-size:13px;margin:0 0 14px;line-height:1.5}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+select,input[type=number]{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.checks label{display:flex;gap:8px;align-items:center;font-weight:500;border:1px solid var(--line);border-radius:10px;padding:9px 10px;margin:0;cursor:pointer;font-size:14px}
+.cta{width:100%;margin-top:18px;background:var(--acc);color:#fff;border:0;border-radius:12px;padding:14px;font-size:16px;font-weight:700;cursor:pointer}
+.cta:hover{background:#095c6b}
+.sample{width:100%;margin-top:10px;background:#fff;color:var(--acc);border:1.5px dashed #9fc9d2;border-radius:12px;padding:11px;font-size:14px;font-weight:600;cursor:pointer}
+.priv{font-size:12px;color:var(--mut);margin-top:12px;line-height:1.5}
+.res-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.res-head h2{margin:0;font-size:20px}
+.total{background:#e7f5ee;color:var(--ok);font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px}
+.prog{border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px;background:#fff}
+.prog .hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.prog h3{margin:0;font-size:17px}
+.badge{font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px}
+.b-likely{background:#e7f5ee;color:var(--ok)}.b-maybe{background:#fdf3e0;color:var(--warn)}.b-no{background:#eef1f6;color:var(--mut)}
+.prog p{margin:8px 0;color:#33415e;line-height:1.55;font-size:14.5px}
+.why{background:#f6f8fb;border-radius:10px;padding:10px 12px;font-size:13.5px;color:#33415e;line-height:1.6}
+.prog ul{margin:10px 0 0;padding-left:18px;font-size:14px;line-height:1.7;color:#33415e}
+.val{font-weight:800;color:var(--ink)}
+.empty{color:var(--mut);text-align:center;padding:44px 16px;line-height:1.6}
+footer{color:var(--mut);font-size:12.5px;line-height:1.6;padding:0 0 34px}
+@media print{header,.formcard,.cta,.sample,.lang{display:none}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><div class="logo">ClearPath <span>Benefits</span></div>
+  <div class="lang"><button id="btn-en" class="on" onclick="setLang('en')">English</button>
+  <button id="btn-zh" onclick="setLang('zh')">中文</button></div></div>
+  <h1 data-i="h1">Find the help your family is already eligible for — in 2 minutes, in your language.</h1>
+  <p class="sub" data-i="sub">Food, health coverage, energy bills, school meals. Answer 6 plain questions. No account, no jargon, nothing leaves your browser until you choose to save.</p>
+  <div class="stats">
+    <div><b>5</b><small data-i="s1">programs checked</small></div>
+    <div><b>2 min</b><small data-i="s2">start to checklist</small></div>
+    <div><b>$0</b><small data-i="s3">free, no sign-up to check</small></div>
+  </div>
+</div></header>
+
+<main class="wrap"><div class="grid">
+<section class="card formcard">
+  <h2 data-i="f1">Tell us about your household</h2>
+  <p class="hint" data-i="f2">Estimates only — final eligibility is decided by each program. We show our math so you can check it.</p>
+  <div class="row">
+    <div><label data-i="state">State</label>
+      <select id="state"><option>California</option><option>New York</option><option>Texas</option><option>Washington</option><option>Illinois</option><option>Other</option></select></div>
+    <div><label data-i="size">Household size</label>
+      <input type="number" id="size" min="1" max="12" value="3"></div>
+  </div>
+  <label data-i="income">Monthly income before tax (USD)</label>
+  <input type="number" id="income" min="0" step="50" value="2600">
+  <label data-i="who">Who is in your household?</label>
+  <div class="checks">
+    <label><input type="checkbox" id="kids" checked><span data-i="kids">Children under 18</span></label>
+    <label><input type="checkbox" id="baby"><span data-i="baby">Pregnant / baby under 5</span></label>
+    <label><input type="checkbox" id="senior"><span data-i="senior">Age 65+</span></label>
+    <label><input type="checkbox" id="disab"><span data-i="disab">Disability</span></label>
+  </div>
+  <label data-i="rent">Monthly rent + utilities (USD)</label>
+  <input type="number" id="rent" min="0" step="50" value="1450">
+  <button class="cta" onclick="check()" data-i="go">Check my eligibility →</button>
+  <button class="sample" onclick="sample()" data-i="sample">Try a sample family</button>
+  <p class="priv" data-i="priv">🔒 Private by design: this check runs on your device. Save a checklist only if you create an account.</p>
+</section>
+
+<section class="card">
+  <div class="res-head"><h2 data-i="r1">Your results</h2><span class="total" id="total" hidden></span></div>
+  <div id="results"><div class="empty" data-i="empty">👈 Answer the questions and tap “Check” —<br>you'll get a program-by-program verdict, the math behind it,<br>and the exact documents to bring.</div></div>
+</section>
+</div></main>
+
+<footer class="wrap" data-i="foot">ClearPath Benefits is an independent guide, not a government agency. Thresholds shown are simplified 2026 federal guidelines; states set many of their own limits. Always confirm on the official program page before applying. Built on AWS Amplify (free Basic plan) with the AWS Agent Toolkit Amplify skill.</footer>
+
+<script>
+// Simplified 2026 federal poverty guideline (contiguous US), annual, by household size
+const FPL=[0,15650,21150,26650,32150,37650,43150,48650,54150];
+const fpl=n=>FPL[Math.min(n,8)]+(n>8?(n-8)*5500:0);
+const T={
+en:{h1:"Find the help your family is already eligible for — in 2 minutes, in your language.",
+sub:"Food, health coverage, energy bills, school meals. Answer 6 plain questions. No account, no jargon, nothing leaves your browser until you choose to save.",
+s1:"programs checked",s2:"start to checklist",s3:"free, no sign-up to check",
+f1:"Tell us about your household",f2:"Estimates only — final eligibility is decided by each program. We show our math so you can check it.",
+state:"State",size:"Household size",income:"Monthly income before tax (USD)",who:"Who is in your household?",
+kids:"Children under 18",baby:"Pregnant / baby under 5",senior:"Age 65+",disab:"Disability",
+rent:"Monthly rent + utilities (USD)",go:"Check my eligibility →",sample:"Try a sample family",
+priv:"🔒 Private by design: this check runs on your device. Save a checklist only if you create an account.",
+r1:"Your results",empty:"👈 Answer the questions and tap “Check” —<br>you'll get a program-by-program verdict, the math behind it,<br>and the exact documents to bring.",
+foot:"ClearPath Benefits is an independent guide, not a government agency. Thresholds shown are simplified 2026 federal guidelines; states set many of their own limits. Always confirm on the official program page before applying. Built on AWS Amplify (free Basic plan) with the AWS Agent Toolkit Amplify skill.",
+likely:"Likely eligible",maybe:"Worth applying",no:"Probably not",
+est:"Estimated value",docs:"Bring these documents",next:"Next step",
+total:v=>"Up to ≈ $"+v.toLocaleString()+" / month in support"},
+zh:{h1:"2 分钟，查清你家已经有资格领的补助——用你的语言。",
+sub:"食品、医保、电费、学校午餐。回答 6 个简单问题。不用注册、没有术语，你不保存，数据就不离开浏览器。",
+s1:"个项目一次查清",s2:"从开始到清单",s3:"免费，无需注册即可查",
+f1:"说说你家的情况",f2:"仅为估算——最终资格由各项目决定。我们把计算过程写出来，你可以自己核对。",
+state:"所在州",size:"家庭人数",income:"税前月收入（美元）",who:"家里有谁？",
+kids:"18 岁以下孩子",baby:"孕期 / 5 岁以下宝宝",senior:"65 岁以上",disab:"残障人士",
+rent:"每月房租+水电（美元）",go:"查看我的资格 →",sample:"试一个示例家庭",
+priv:"🔒 隐私设计：查询在本机运行。只有你主动注册保存时，清单才会上传。",
+r1:"你的结果",empty:"👈 回答左边的问题，点「查看」——<br>你会得到每个项目的判断、背后的计算，<br>以及要带哪些文件。",
+foot:"ClearPath Benefits 是独立指南，不是政府机构。所示门槛为简化的 2026 年联邦标准；许多州有自己的限额。申请前请在官方页面确认。本应用由 AWS Agent Toolkit 的 Amplify skill 构建，运行于 AWS Amplify 免费 Basic 计划。",
+likely:"很可能符合",maybe:"值得申请",no:"可能不符合",
+est:"估算价值",docs:"带这些文件",next:"下一步",
+total:v=>"每月最高约 $"+v.toLocaleString()+" 补助"}};
+let lang="en";
+function setLang(l){lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
+ document.querySelectorAll("[data-i]").forEach(e=>{const k=e.dataset.i;if(T[l][k])e.innerHTML=T[l][k]});
+ document.getElementById("btn-en").classList.toggle("on",l==="en");
+ document.getElementById("btn-zh").classList.toggle("on",l==="zh");
+ if(window._ran)check();}
+function sample(){document.getElementById("size").value=4;document.getElementById("income").value=3100;
+ document.getElementById("rent").value=1700;document.getElementById("kids").checked=true;
+ document.getElementById("baby").checked=true;check();}
+function verdict(ratio,cap){return ratio<=cap?"likely":ratio<=cap*1.15?"maybe":"no"}
+function check(){
+ window._ran=true;
+ const n=+document.getElementById("size").value||1, inc=+document.getElementById("income").value||0,
+ rent=+document.getElementById("rent").value||0, kids=document.getElementById("kids").checked,
+ baby=document.getElementById("baby").checked, senior=document.getElementById("senior").checked,
+ disab=document.getElementById("disab").checked, st=document.getElementById("state").value;
+ const annual=inc*12, base=fpl(n), ratio=annual/base, pct=Math.round(ratio*100), t=T[lang];
+ const P=[];
+ // SNAP: gross <=130% FPL (many states 200% BBCE)
+ P.push({name:lang==="zh"?"SNAP 食品补助（粮票）":"SNAP food benefits",v:verdict(ratio,1.3),
+  val:Math.max(0,Math.round((975-Math.max(0,inc-rent*0.5)*0.3)/10)*10),
+  desc:lang==="zh"?"每月发到 EBT 卡上买食品，超市和农夫市场都能用。":"Monthly money on an EBT card for groceries, accepted at stores and farmers markets.",
+  why:(lang==="zh"?`你家年收入约 $${annual.toLocaleString()}，是联邦贫困线的 ${pct}%；SNAP 一般要求 ≤130%（许多州放宽到 200%）。`
+                 :`Your household income ≈ $${annual.toLocaleString()}/yr = ${pct}% of the federal poverty line; SNAP generally requires ≤130% (many states allow up to 200%).`),
+  docs:lang==="zh"?["身份证件","收入证明（工资单）","房租/水电账单"]:["Photo ID","Proof of income (pay stubs)","Rent / utility bills"],
+  next:lang==="zh"?`在 ${st} 州的福利网站在线申请，约 30 分钟；面试可电话进行。`:`Apply online on your state benefits site (~30 min); the interview can be by phone.`});
+ // Medicaid/CHIP
+ const medCap=kids||baby?2.0:1.38;
+ P.push({name:lang==="zh"?"Medicaid / CHIP 医保":"Medicaid / CHIP health coverage",v:verdict(ratio,medCap),val:420,
+  desc:lang==="zh"?"免费或低价医疗保险，孩子和孕期的覆盖门槛更高。":"Free or low-cost health insurance; thresholds are higher for children and pregnancy.",
+  why:(lang==="zh"?`你的收入是贫困线的 ${pct}%；${kids||baby?"有孩子/孕期时":"成人"}门槛约为 ${Math.round(medCap*100)}%（各州不同）。`
+                 :`Your income is ${pct}% of the poverty line; the threshold is ≈${Math.round(medCap*100)}% ${kids||baby?"for children/pregnancy":"for adults"} (varies by state).`),
+  docs:lang==="zh"?["身份证件","收入证明","居住证明"]:["Photo ID","Proof of income","Proof of residency"],
+  next:lang==="zh"?"在 HealthCare.gov 或州医保网站申请，全年可办。":"Apply at HealthCare.gov or your state Medicaid site — open year-round."});
+ // WIC
+ if(baby)P.push({name:lang==="zh"?"WIC 孕产妇与婴幼儿营养":"WIC nutrition for moms & little kids",v:verdict(ratio,1.85),val:75,
+  desc:lang==="zh"?"每月食品包（牛奶、鸡蛋、蔬果、婴儿食品）+ 营养咨询。":"Monthly food package (milk, eggs, produce, baby food) plus nutrition support.",
+  why:(lang==="zh"?`WIC 门槛为贫困线 185%，你的收入是 ${pct}%。`:`WIC allows up to 185% of the poverty line; you're at ${pct}%.`),
+  docs:lang==="zh"?["身份证件","收入证明","宝宝出生证明"]:["Photo ID","Proof of income","Baby's birth certificate"],
+  next:lang==="zh"?"联系本地 WIC 诊所预约，首次需带宝宝到场。":"Call your local WIC clinic to book; bring your baby to the first visit."});
+ // LIHEAP
+ P.push({name:lang==="zh"?"LIHEAP 电费/取暖补助":"LIHEAP energy bill help",v:verdict(ratio,1.5),val:120,
+  desc:lang==="zh"?"直接付给电力/燃气公司的账单补助，欠费断电时可加急。":"A credit paid straight to your electric/gas company; crisis help if shutoff is near.",
+  why:(lang==="zh"?`LIHEAP 一般要求 ≤贫困线 150%，你的收入是 ${pct}%；房租水电占收入 ${inc?Math.round(rent/inc*100):0}%。`
+                 :`LIHEAP generally requires ≤150% of the poverty line; you're at ${pct}%. Housing takes ${inc?Math.round(rent/inc*100):0}% of income.`),
+  docs:lang==="zh"?["最近一期电费账单","收入证明","身份证件"]:["Recent utility bill","Proof of income","Photo ID"],
+  next:lang==="zh"?"通过本地社区行动机构申请，冬季名额先到先得。":"Apply through your local community action agency; winter funds go fast."});
+ // School meals
+ if(kids)P.push({name:lang==="zh"?"学校免费/减价午餐":"Free / reduced school meals",v:verdict(ratio,1.85),val:110,
+  desc:lang==="zh"?"孩子在校免费或减价早午餐，按学年申请一次。":"Free or reduced-price breakfast and lunch at school; apply once per school year.",
+  why:(lang==="zh"?`免费餐 ≤贫困线 130%，减价餐 ≤185%；你的收入是 ${pct}%。`:`Free meals ≤130%, reduced ≤185% of the poverty line; you're at ${pct}%.`),
+  docs:lang==="zh"?["只需填表，无需文件（可能抽查）"]:["Just the form — no documents unless audited"],
+  next:lang==="zh"?"在学校网站或开学资料包里提交申请表。":"Submit the form on your school district site or in the back-to-school packet."});
+ const order={likely:0,maybe:1,no:2};P.sort((a,b)=>order[a.v]-order[b.v]);
+ const sum=P.filter(p=>p.v!=="no").reduce((s,p)=>s+p.val,0);
+ const tot=document.getElementById("total");tot.hidden=sum===0;tot.textContent=t.total(sum);
+ document.getElementById("results").innerHTML=P.map(p=>`
+  <div class="prog"><div class="hd"><h3>${p.name}</h3><span class="badge b-${p.v}">${t[p.v]}</span></div>
+  <p>${p.desc} <span class="val">${t.est}: ≈ $${p.val}/mo</span></p>
+  <div class="why">🧮 ${p.why}</div>
+  <ul><li><b>${t.docs}:</b> ${p.docs.join(" · ")}</li><li><b>${t.next}:</b> ${p.next}</li></ul></div>`).join("");
+}
+if(location.hash==="#demo")sample();
+if(location.hash==="#zh"){setLang("zh");sample();}
+</script>
+</body>
+</html>
